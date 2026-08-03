@@ -1,0 +1,19 @@
+<?xml version="1.0" standalone="no" ?>
+<!DOCTYPE project PUBLIC "-//audacityproject-1.3.0//DTD//EN" "http://audacity.sourceforge.net/xml/audacityproject-1.3.0.dtd" >
+<project xmlns="http://audacity.sourceforge.net/xml/" projname="SOUND827_data" version="1.3.0" audacityversion="2.0.4" sel0="0.0000000000" sel1="4.2672108844" vpos="0" h="0.0000000000" zoom="413.8534625685" rate="11025.0">
+	<tags>
+		<tag name="YEAR" value="2014-04-18"/>
+		<tag name="Copyright" value="@notwendig"/>
+		<tag name="TITLE" value="TK-80 Intro"/>
+	</tags>
+	<wavetrack name="SOUND827" channel="2" linked="0" mute="0" solo="0" height="150" minimized="0" isSelected="1" rate="11025" gain="1.0" pan="0.0">
+		<waveclip offset="0.00000000">
+			<sequence maxsamples="524288" sampleformat="131073" numsamples="47046">
+				<waveblock start="0">
+					<simpleblockfile filename="e0000ddb.au" len="47046" min="-0.828125" max="0.90625" rms="0.152424"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+	</wavetrack>
+</project>

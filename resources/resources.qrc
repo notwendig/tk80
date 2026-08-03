@@ -1,0 +1,23 @@
+<RCC>
+    <qresource prefix="/sounds">
+        <file alias="poweron.wav">poweron.wav</file>
+        <file alias="poweroff.wav">poweroff.wav</file>
+        <file alias="key.wav">key.wav</file>
+        <file alias="switch.wav">switch.wav</file>
+        <file alias="floop.wav">floop.wav</file>
+    </qresource>
+    <qresource prefix="/images">
+        <file alias="tk80.png">background.png</file>
+        <file alias="tk80inv.png">background_down.png</file>
+        <file alias="i0">Input0.png</file>
+        <file alias="i1">Input1.png</file>
+        <file alias="o0">Output0.png</file>
+        <file alias="o1">Output1.png</file>
+        <file alias="power">power.png</file>
+        <file>tk80.ico</file>
+    </qresource>
+    <qresource prefix="/roms">
+        <file alias="tk-80.bin">tk-80.cim</file>
+    </qresource>
+    <qresource prefix="/"/>
+</RCC>
